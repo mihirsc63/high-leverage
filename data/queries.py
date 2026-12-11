@@ -35,6 +35,7 @@ COLUMNS = (
     "inning", "inning_topbot", "outs_when_up", "balls", "strikes",
     "on_1b", "on_2b", "on_3b", "home_team", "away_team",
     "home_score", "away_score", "bat_score", "fld_score",
+    "post_bat_score", "home_win_exp",
 )
 PITCH_ORDER = "game_date, game_pk, at_bat_number, pitch_number"
 
@@ -177,3 +178,21 @@ def get_statcast_player_ids() -> list[int]:
     """Every pitcher and batter ID in the Statcast cache."""
     ids = _run("SELECT pitcher AS player_id FROM pitches UNION SELECT batter FROM pitches", [])
     return sorted(ids["player_id"].astype(int).tolist())
+
+
+def get_plate_appearance_states(season: int, *,
+                                game_types: tuple[str, ...] = REGULAR_SEASON) -> pd.DataFrame:
+    """One row per plate appearance: the game state when it began, plus the half-inning's final score."""
+    return _run(
+        """
+        SELECT game_pk, inning, inning_topbot, at_bat_number, outs_when_up AS outs,
+               on_1b IS NOT NULL AS on_first, on_2b IS NOT NULL AS on_second,
+               on_3b IS NOT NULL AS on_third, bat_score, home_score, away_score, home_win_exp,
+               MAX(post_bat_score) OVER (PARTITION BY game_pk, inning, inning_topbot) AS inning_end_score
+        FROM pitches
+        WHERE game_year = ? AND list_contains(?, game_type)
+        QUALIFY pitch_number = 1
+        ORDER BY game_pk, at_bat_number
+        """,
+        [season, list(game_types)],
+    )
