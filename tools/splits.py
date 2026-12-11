@@ -21,8 +21,7 @@ NOT_AT_BATS = WALKS | SAC_FLIES | SAC_BUNTS | {"hit_by_pitch", "catcher_interf"}
 NOT_PLATE_APPEARANCES = {"truncated_pa"}
 
 
-class SplitLine(BaseModel):
-    vs_hand: Hand
+class StatLine(BaseModel):
     plate_appearances: int
     at_bats: int
     hits: int
@@ -38,6 +37,10 @@ class SplitLine(BaseModel):
     bb_pct: float | None
 
 
+class SplitLine(StatLine):
+    vs_hand: Hand
+
+
 class PlatoonSplits(BaseModel):
     player_id: int
     role: Role
@@ -51,10 +54,9 @@ def _rate(numerator: float, denominator: float, digits: int = 3) -> float | None
     return round(numerator / denominator, digits) if denominator else None
 
 
-def compute_split_line(pitches: pd.DataFrame, opponent_column: str, hand: Hand) -> SplitLine:
-    """One stat line against one hand from a DataFrame of pitches."""
-    vs_hand = pitches[pitches[opponent_column] == hand]
-    ended = vs_hand[vs_hand["events"].notna() & ~vs_hand["events"].isin(NOT_PLATE_APPEARANCES)]
+def compute_stat_line(pitches: pd.DataFrame) -> StatLine:
+    """A batting line from any set of pitches: one split, one matchup, one season."""
+    ended = pitches[pitches["events"].notna() & ~pitches["events"].isin(NOT_PLATE_APPEARANCES)]
     events = ended["events"]
 
     plate_appearances = len(ended)
@@ -66,8 +68,7 @@ def compute_split_line(pitches: pd.DataFrame, opponent_column: str, hand: Hand) 
     sac_flies = int(events.isin(SAC_FLIES).sum())
     strikeouts = int(events.isin(STRIKEOUTS).sum())
 
-    return SplitLine(
-        vs_hand=hand,
+    return StatLine(
         plate_appearances=plate_appearances,
         at_bats=at_bats,
         hits=hits,
@@ -82,6 +83,12 @@ def compute_split_line(pitches: pd.DataFrame, opponent_column: str, hand: Hand) 
         k_pct=_rate(100 * strikeouts, plate_appearances, 1),
         bb_pct=_rate(100 * walks, plate_appearances, 1),
     )
+
+
+def compute_split_line(pitches: pd.DataFrame, opponent_column: str, hand: Hand) -> SplitLine:
+    """One stat line against one hand."""
+    vs_hand = pitches[pitches[opponent_column] == hand]
+    return SplitLine(vs_hand=hand, **compute_stat_line(vs_hand).model_dump())
 
 
 def compute_platoon_splits(pitches: pd.DataFrame, player_id: int, role: Role,
