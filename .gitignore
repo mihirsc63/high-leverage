@@ -4,3 +4,4 @@ data/cache/*
 *.parquet
 *.duckdb
 __pycache__/
+.pytest_cache/
