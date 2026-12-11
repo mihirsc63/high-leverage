@@ -1,0 +1,606 @@
+{
+ "season": 2026,
+ "seed": 2026,
+ "games": [
+  {
+   "game_pk": 824214,
+   "date": "2026-03-30",
+   "away_team": "Boston Red Sox",
+   "home_team": "Houston Astros"
+  },
+  {
+   "game_pk": 824702,
+   "date": "2026-03-30",
+   "away_team": "Los Angeles Angels",
+   "home_team": "Chicago Cubs"
+  },
+  {
+   "game_pk": 822758,
+   "date": "2026-04-03",
+   "away_team": "Los Angeles Dodgers",
+   "home_team": "Washington Nationals"
+  },
+  {
+   "game_pk": 823240,
+   "date": "2026-04-03",
+   "away_team": "New York Mets",
+   "home_team": "San Francisco Giants"
+  },
+  {
+   "game_pk": 824455,
+   "date": "2026-04-08",
+   "away_team": "Kansas City Royals",
+   "home_team": "Cleveland Guardians"
+  },
+  {
+   "game_pk": 824452,
+   "date": "2026-04-19",
+   "away_team": "Baltimore Orioles",
+   "home_team": "Cleveland Guardians"
+  },
+  {
+   "game_pk": 822748,
+   "date": "2026-04-22",
+   "away_team": "Atlanta Braves",
+   "home_team": "Washington Nationals"
+  },
+  {
+   "game_pk": 823231,
+   "date": "2026-04-22",
+   "away_team": "Los Angeles Dodgers",
+   "home_team": "San Francisco Giants"
+  },
+  {
+   "game_pk": 824286,
+   "date": "2026-04-22",
+   "away_team": "Milwaukee Brewers",
+   "home_team": "Detroit Tigers"
+  },
+  {
+   "game_pk": 824124,
+   "date": "2026-04-24",
+   "away_team": "Los Angeles Angels",
+   "home_team": "Kansas City Royals"
+  },
+  {
+   "game_pk": 824931,
+   "date": "2026-04-28",
+   "away_team": "Detroit Tigers",
+   "home_team": "Atlanta Braves"
+  },
+  {
+   "game_pk": 823312,
+   "date": "2026-04-29",
+   "away_team": "Chicago Cubs",
+   "home_team": "San Diego Padres"
+  },
+  {
+   "game_pk": 824042,
+   "date": "2026-05-02",
+   "away_team": "New York Mets",
+   "home_team": "Los Angeles Angels"
+  },
+  {
+   "game_pk": 824522,
+   "date": "2026-05-08",
+   "away_team": "Houston Astros",
+   "home_team": "Cincinnati Reds"
+  },
+  {
+   "game_pk": 824607,
+   "date": "2026-05-08",
+   "away_team": "Seattle Mariners",
+   "home_team": "Chicago White Sox"
+  },
+  {
+   "game_pk": 823305,
+   "date": "2026-05-10",
+   "away_team": "St. Louis Cardinals",
+   "home_team": "San Diego Padres"
+  },
+  {
+   "game_pk": 823793,
+   "date": "2026-05-10",
+   "away_team": "New York Yankees",
+   "home_team": "Milwaukee Brewers"
+  },
+  {
+   "game_pk": 824765,
+   "date": "2026-05-10",
+   "away_team": "Tampa Bay Rays",
+   "home_team": "Boston Red Sox"
+  },
+  {
+   "game_pk": 823712,
+   "date": "2026-05-12",
+   "away_team": "Miami Marlins",
+   "home_team": "Minnesota Twins"
+  },
+  {
+   "game_pk": 824442,
+   "date": "2026-05-12",
+   "away_team": "Los Angeles Angels",
+   "home_team": "Cleveland Guardians"
+  },
+  {
+   "game_pk": 824517,
+   "date": "2026-05-14",
+   "away_team": "Washington Nationals",
+   "home_team": "Cincinnati Reds"
+  },
+  {
+   "game_pk": 822739,
+   "date": "2026-05-15",
+   "away_team": "Baltimore Orioles",
+   "home_team": "Washington Nationals"
+  },
+  {
+   "game_pk": 824680,
+   "date": "2026-05-18",
+   "away_team": "Milwaukee Brewers",
+   "home_team": "Chicago Cubs"
+  },
+  {
+   "game_pk": 824274,
+   "date": "2026-05-21",
+   "away_team": "Cleveland Guardians",
+   "home_team": "Detroit Tigers"
+  },
+  {
+   "game_pk": 822814,
+   "date": "2026-05-23",
+   "away_team": "Pittsburgh Pirates",
+   "home_team": "Toronto Blue Jays"
+  },
+  {
+   "game_pk": 823861,
+   "date": "2026-05-24",
+   "away_team": "New York Mets",
+   "home_team": "Miami Marlins"
+  },
+  {
+   "game_pk": 823216,
+   "date": "2026-05-26",
+   "away_team": "Arizona Diamondbacks",
+   "home_team": "San Francisco Giants"
+  },
+  {
+   "game_pk": 824106,
+   "date": "2026-05-26",
+   "away_team": "New York Yankees",
+   "home_team": "Kansas City Royals"
+  },
+  {
+   "game_pk": 825001,
+   "date": "2026-05-31",
+   "away_team": "New York Yankees",
+   "home_team": "Athletics"
+  },
+  {
+   "game_pk": 822730,
+   "date": "2026-06-01",
+   "away_team": "Miami Marlins",
+   "home_team": "Washington Nationals"
+  },
+  {
+   "game_pk": 825078,
+   "date": "2026-06-01",
+   "away_team": "Los Angeles Dodgers",
+   "home_team": "Arizona Diamondbacks"
+  },
+  {
+   "game_pk": 824189,
+   "date": "2026-06-02",
+   "away_team": "Pittsburgh Pirates",
+   "home_team": "Houston Astros"
+  },
+  {
+   "game_pk": 823780,
+   "date": "2026-06-03",
+   "away_team": "San Francisco Giants",
+   "home_team": "Milwaukee Brewers"
+  },
+  {
+   "game_pk": 824673,
+   "date": "2026-06-05",
+   "away_team": "San Francisco Giants",
+   "home_team": "Chicago Cubs"
+  },
+  {
+   "game_pk": 824268,
+   "date": "2026-06-07",
+   "away_team": "Seattle Mariners",
+   "home_team": "Detroit Tigers"
+  },
+  {
+   "game_pk": 824916,
+   "date": "2026-06-07",
+   "away_team": "Pittsburgh Pirates",
+   "home_team": "Atlanta Braves"
+  },
+  {
+   "game_pk": 823620,
+   "date": "2026-06-09",
+   "away_team": "St. Louis Cardinals",
+   "home_team": "New York Mets"
+  },
+  {
+   "game_pk": 822804,
+   "date": "2026-06-10",
+   "away_team": "Philadelphia Phillies",
+   "home_team": "Toronto Blue Jays"
+  },
+  {
+   "game_pk": 824506,
+   "date": "2026-06-14",
+   "away_team": "Arizona Diamondbacks",
+   "home_team": "Cincinnati Reds"
+  },
+  {
+   "game_pk": 823536,
+   "date": "2026-06-17",
+   "away_team": "Chicago White Sox",
+   "home_team": "New York Yankees"
+  },
+  {
+   "game_pk": 823448,
+   "date": "2026-06-18",
+   "away_team": "New York Mets",
+   "home_team": "Philadelphia Phillies"
+  },
+  {
+   "game_pk": 824260,
+   "date": "2026-06-21",
+   "away_team": "Chicago White Sox",
+   "home_team": "Detroit Tigers"
+  },
+  {
+   "game_pk": 823210,
+   "date": "2026-06-23",
+   "away_team": "Athletics",
+   "home_team": "San Francisco Giants"
+  },
+  {
+   "game_pk": 823286,
+   "date": "2026-06-23",
+   "away_team": "Atlanta Braves",
+   "home_team": "San Diego Padres"
+  },
+  {
+   "game_pk": 823849,
+   "date": "2026-06-23",
+   "away_team": "Texas Rangers",
+   "home_team": "Miami Marlins"
+  },
+  {
+   "game_pk": 824743,
+   "date": "2026-06-26",
+   "away_team": "New York Yankees",
+   "home_team": "Boston Red Sox"
+  },
+  {
+   "game_pk": 824744,
+   "date": "2026-06-28",
+   "away_team": "New York Yankees",
+   "home_team": "Boston Red Sox"
+  },
+  {
+   "game_pk": 823935,
+   "date": "2026-07-02",
+   "away_team": "San Diego Padres",
+   "home_team": "Los Angeles Dodgers"
+  },
+  {
+   "game_pk": 824906,
+   "date": "2026-07-02",
+   "away_team": "St. Louis Cardinals",
+   "home_team": "Atlanta Braves"
+  },
+  {
+   "game_pk": 824904,
+   "date": "2026-07-03",
+   "away_team": "New York Mets",
+   "home_team": "Atlanta Braves"
+  },
+  {
+   "game_pk": 824982,
+   "date": "2026-07-03",
+   "away_team": "Miami Marlins",
+   "home_team": "Athletics"
+  },
+  {
+   "game_pk": 824171,
+   "date": "2026-07-04",
+   "away_team": "Tampa Bay Rays",
+   "home_team": "Houston Astros"
+  },
+  {
+   "game_pk": 824658,
+   "date": "2026-07-04",
+   "away_team": "St. Louis Cardinals",
+   "home_team": "Chicago Cubs"
+  },
+  {
+   "game_pk": 824980,
+   "date": "2026-07-05",
+   "away_team": "Miami Marlins",
+   "home_team": "Athletics"
+  },
+  {
+   "game_pk": 824253,
+   "date": "2026-07-08",
+   "away_team": "Athletics",
+   "home_team": "Detroit Tigers"
+  },
+  {
+   "game_pk": 822878,
+   "date": "2026-07-10",
+   "away_team": "Houston Astros",
+   "home_team": "Texas Rangers"
+  },
+  {
+   "game_pk": 823356,
+   "date": "2026-07-11",
+   "away_team": "Milwaukee Brewers",
+   "home_team": "Pittsburgh Pirates"
+  },
+  {
+   "game_pk": 824492,
+   "date": "2026-07-11",
+   "away_team": "Chicago Cubs",
+   "home_team": "Cincinnati Reds"
+  },
+  {
+   "game_pk": 823602,
+   "date": "2026-07-12",
+   "away_team": "Boston Red Sox",
+   "home_team": "New York Mets"
+  },
+  {
+   "game_pk": 824814,
+   "date": "2026-07-12",
+   "away_team": "Kansas City Royals",
+   "home_team": "Baltimore Orioles"
+  },
+  {
+   "game_pk": 824899,
+   "date": "2026-07-18",
+   "away_team": "Texas Rangers",
+   "home_team": "Atlanta Braves"
+  },
+  {
+   "game_pk": 823523,
+   "date": "2026-07-19",
+   "away_team": "Los Angeles Dodgers",
+   "home_team": "New York Yankees"
+  },
+  {
+   "game_pk": 824167,
+   "date": "2026-07-20",
+   "away_team": "Miami Marlins",
+   "home_team": "Houston Astros"
+  },
+  {
+   "game_pk": 824409,
+   "date": "2026-07-21",
+   "away_team": "Minnesota Twins",
+   "home_team": "Cleveland Guardians"
+  },
+  {
+   "game_pk": 823601,
+   "date": "2026-07-24",
+   "away_team": "Los Angeles Dodgers",
+   "home_team": "New York Mets"
+  },
+  {
+   "game_pk": 822869,
+   "date": "2026-07-25",
+   "away_team": "Seattle Mariners",
+   "home_team": "Texas Rangers"
+  },
+  {
+   "game_pk": 823105,
+   "date": "2026-08-06",
+   "away_team": "Detroit Tigers",
+   "home_team": "Seattle Mariners"
+  },
+  {
+   "game_pk": 823511,
+   "date": "2026-08-12",
+   "away_team": "Seattle Mariners",
+   "home_team": "New York Yankees"
+  },
+  {
+   "game_pk": 823916,
+   "date": "2026-08-12",
+   "away_team": "Kansas City Royals",
+   "home_team": "Los Angeles Dodgers"
+  },
+  {
+   "game_pk": 823346,
+   "date": "2026-08-14",
+   "away_team": "Boston Red Sox",
+   "home_team": "Pittsburgh Pirates"
+  },
+  {
+   "game_pk": 823993,
+   "date": "2026-08-14",
+   "away_team": "Kansas City Royals",
+   "home_team": "Los Angeles Angels"
+  },
+  {
+   "game_pk": 823423,
+   "date": "2026-08-18",
+   "away_team": "Miami Marlins",
+   "home_team": "Philadelphia Phillies"
+  },
+  {
+   "game_pk": 822860,
+   "date": "2026-08-19",
+   "away_team": "Washington Nationals",
+   "home_team": "Texas Rangers"
+  },
+  {
+   "game_pk": 822857,
+   "date": "2026-08-21",
+   "away_team": "Los Angeles Angels",
+   "home_team": "Texas Rangers"
+  },
+  {
+   "game_pk": 824800,
+   "date": "2026-08-21",
+   "away_team": "Tampa Bay Rays",
+   "home_team": "Baltimore Orioles"
+  },
+  {
+   "game_pk": 824316,
+   "date": "2026-08-22",
+   "away_team": "Cleveland Guardians",
+   "home_team": "Colorado Rockies"
+  },
+  {
+   "game_pk": 823582,
+   "date": "2026-08-29",
+   "away_team": "Houston Astros",
+   "home_team": "New York Mets"
+  },
+  {
+   "game_pk": 823982,
+   "date": "2026-08-31",
+   "away_team": "New York Yankees",
+   "home_team": "Los Angeles Angels"
+  },
+  {
+   "game_pk": 823984,
+   "date": "2026-09-01",
+   "away_team": "New York Yankees",
+   "home_team": "Los Angeles Angels"
+  },
+  {
+   "game_pk": 824470,
+   "date": "2026-09-02",
+   "away_team": "San Diego Padres",
+   "home_team": "Cincinnati Reds"
+  },
+  {
+   "game_pk": 823093,
+   "date": "2026-09-04",
+   "away_team": "Athletics",
+   "home_team": "Seattle Mariners"
+  },
+  {
+   "game_pk": 823256,
+   "date": "2026-09-04",
+   "away_team": "New York Yankees",
+   "home_team": "San Diego Padres"
+  },
+  {
+   "game_pk": 824387,
+   "date": "2026-09-04",
+   "away_team": "Detroit Tigers",
+   "home_team": "Cleveland Guardians"
+  },
+  {
+   "game_pk": 824797,
+   "date": "2026-09-04",
+   "away_team": "Boston Red Sox",
+   "home_team": "Baltimore Orioles"
+  },
+  {
+   "game_pk": 823336,
+   "date": "2026-09-06",
+   "away_team": "Los Angeles Angels",
+   "home_team": "Pittsburgh Pirates"
+  },
+  {
+   "game_pk": 824065,
+   "date": "2026-09-06",
+   "away_team": "Toronto Blue Jays",
+   "home_team": "Kansas City Royals"
+  },
+  {
+   "game_pk": 823172,
+   "date": "2026-09-09",
+   "away_team": "St. Louis Cardinals",
+   "home_team": "San Francisco Giants"
+  },
+  {
+   "game_pk": 824871,
+   "date": "2026-09-09",
+   "away_team": "Tampa Bay Rays",
+   "home_team": "Atlanta Braves"
+  },
+  {
+   "game_pk": 824630,
+   "date": "2026-09-12",
+   "away_team": "Pittsburgh Pirates",
+   "home_team": "Chicago Cubs"
+  },
+  {
+   "game_pk": 822925,
+   "date": "2026-09-15",
+   "away_team": "Athletics",
+   "home_team": "Tampa Bay Rays"
+  },
+  {
+   "game_pk": 824384,
+   "date": "2026-09-15",
+   "away_team": "Chicago White Sox",
+   "home_team": "Cleveland Guardians"
+  },
+  {
+   "game_pk": 823571,
+   "date": "2026-09-19",
+   "away_team": "Philadelphia Phillies",
+   "home_team": "New York Mets"
+  },
+  {
+   "game_pk": 822840,
+   "date": "2026-09-22",
+   "away_team": "New York Mets",
+   "home_team": "Texas Rangers"
+  },
+  {
+   "game_pk": 824301,
+   "date": "2026-09-23",
+   "away_team": "Arizona Diamondbacks",
+   "home_team": "Colorado Rockies"
+  },
+  {
+   "game_pk": 824059,
+   "date": "2026-09-24",
+   "away_team": "Chicago White Sox",
+   "home_team": "Kansas City Royals"
+  },
+  {
+   "game_pk": 823489,
+   "date": "2026-09-25",
+   "away_team": "Baltimore Orioles",
+   "home_team": "New York Yankees"
+  },
+  {
+   "game_pk": 824220,
+   "date": "2026-09-25",
+   "away_team": "Pittsburgh Pirates",
+   "home_team": "Detroit Tigers"
+  },
+  {
+   "game_pk": 824544,
+   "date": "2026-09-25",
+   "away_team": "Colorado Rockies",
+   "home_team": "Chicago White Sox"
+  },
+  {
+   "game_pk": 823407,
+   "date": "2026-09-26",
+   "away_team": "Tampa Bay Rays",
+   "home_team": "Philadelphia Phillies"
+  },
+  {
+   "game_pk": 823246,
+   "date": "2026-09-27",
+   "away_team": "Arizona Diamondbacks",
+   "home_team": "San Diego Padres"
+  }
+ ]
+}
