@@ -196,3 +196,24 @@ def get_plate_appearance_states(season: int, *,
         """,
         [season, list(game_types)],
     )
+
+
+def get_appearances(season: int, *, game_types: tuple[str, ...] = ALL_MLB_GAMES) -> pd.DataFrame:
+    """One row per pitcher per game: date, pitches thrown, and whether the pitcher started."""
+    return _run(
+        """
+        WITH starters AS (
+            SELECT game_pk, inning_topbot, arg_min(pitcher, at_bat_number) AS starter
+            FROM pitches
+            WHERE game_year = ? AND list_contains(?, game_type)
+            GROUP BY game_pk, inning_topbot
+        )
+        SELECT p.pitcher, p.game_date, p.game_pk, COUNT(*) AS pitches,
+               any_value(p.pitcher = s.starter) AS started
+        FROM pitches AS p JOIN starters AS s USING (game_pk, inning_topbot)
+        WHERE p.game_year = ? AND list_contains(?, p.game_type)
+        GROUP BY p.pitcher, p.game_date, p.game_pk
+        ORDER BY p.game_date, p.game_pk, p.pitcher
+        """,
+        [season, list(game_types), season, list(game_types)],
+    )
